@@ -1,0 +1,20 @@
+{
+  "videos": [
+    {
+      "id": "269cb6ee-003c-490a-83fa-591bcbc86226",
+      "title": "Tetsing Video",
+      "description": "",
+      "filePath": "/videos/Boot.dev_Insert_-_Nov_11__2025_rCi_l23fU.mp4",
+      "fileName": "Boot.dev_Insert_-_Nov_11__2025_rCi_l23fU.mp4",
+      "thumbnailPath": "/thumbnails/V3_Vgt6JN5Zs.PNG",
+      "createdAt": "2026-01-30T14:20:38.891Z",
+      "subtitles": [],
+      "watermark": {
+        "imagePath": "/watermarks/logo_final_Y1Gkv4-Qn.png",
+        "position": "bottom_right",
+        "opacity": 0.7,
+        "width": 120
+      }
+    }
+  ]
+}

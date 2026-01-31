@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Video Player with ImageKit
 
-## Getting Started
+A video player built with Next.js and ImageKit featuring adaptive streaming, subtitles, watermarks, and quality control.
 
-First, run the development server:
+## Features
 
+- Adaptive Bitrate Streaming (HLS)
+- Multi-language Subtitles (SRT, VTT, ASS)
+- Dynamic Watermarking
+- Quality Control (240p - 1080p)
+- Auto-generated Thumbnails
+- Video Library with JSON storage
+
+## Setup
+
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Create `.env.local` from the example:
+```bash
+cp .env.local.example .env.local
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Add your ImageKit credentials to `.env.local`:
+```env
+NEXT_PUBLIC_IMAGEKIT_URL_ENDPOINT=https://ik.imagekit.io/your_imagekit_id
+IMAGEKIT_PUBLIC_KEY=your_public_key
+IMAGEKIT_PRIVATE_KEY=your_private_key
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Run the dev server:
+```bash
+npm run dev
+```
 
-## Learn More
+5. Open http://localhost:3000
 
-To learn more about Next.js, take a look at the following resources:
+## ImageKit Features Used
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **HLS Streaming**: `video.mp4/ik-master.m3u8?tr=sr-240_360_480_720_1080`
+- **Thumbnails**: `video.mp4/ik-thumbnail.jpg`
+- **Subtitle Overlays**: `l-subtitles,i-subtitles.srt`
+- **Image Watermarks**: `l-image,i-watermark.png`
+- **Quality Control**: `tr=q-70`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Resources
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ImageKit Docs](https://imagekit.io/docs)
+- [Adaptive Streaming](https://imagekit.io/docs/adaptive-bitrate-streaming)
+- [Video Overlays](https://imagekit.io/docs/add-overlays-on-videos)
+- [Next.js SDK](https://imagekit.io/docs/integration/nextjs)
