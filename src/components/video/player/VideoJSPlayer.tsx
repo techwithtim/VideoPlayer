@@ -17,6 +17,15 @@ export default function VideoJSPlayer({ video, urlEndpoint }: VideoJSPlayerProps
 
   const posterUrl = `${urlEndpoint}${video.thumbnailPath || `${video.filePath}/ik-thumbnail.jpg`}?tr=w-1920,h-1080`;
 
+  // Build tracks array for subtitles
+  const tracks = video.subtitles?.map((sub, index) => ({
+    kind: "captions" as const,
+    src: `${urlEndpoint}${sub.filePath}`,
+    srclang: sub.language,
+    label: sub.label,
+    default: index === 0,
+  })) || [];
+
   const videoJsOptions = useMemo(() => ({
     controls: true,
     responsive: true,
@@ -30,13 +39,15 @@ export default function VideoJSPlayer({ video, urlEndpoint }: VideoJSPlayerProps
       },
     ],
     poster: posterUrl,
-  }), [hlsUrl, posterUrl]);
+    tracks: tracks,
+  }), [hlsUrl, posterUrl, tracks]);
 
   const handlePlayerReady = (player: unknown) => {
     playerRef.current = player;
   };
 
   console.log("VideoJS HLS URL:", hlsUrl);
+  console.log("Subtitle tracks:", tracks);
 
   return (
     <div>

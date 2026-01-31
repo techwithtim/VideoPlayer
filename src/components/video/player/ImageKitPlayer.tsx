@@ -9,12 +9,12 @@ interface ImageKitPlayerProps {
 }
 
 export default function ImageKitPlayer({ video, urlEndpoint }: ImageKitPlayerProps) {
-  // Simple poster URL
   const posterUrl = `${urlEndpoint}${video.thumbnailPath || `${video.filePath}/ik-thumbnail.jpg`}?tr=w-1920,h-1080`;
 
-  // Build transformation array with watermark (this works for direct playback)
+  // Build transformation array with watermark and subtitles
   const transformation: Array<Record<string, unknown>> = [];
 
+  // Add watermark overlay if present
   if (video.watermark) {
     transformation.push({
       overlay: {
@@ -22,6 +22,16 @@ export default function ImageKitPlayer({ video, urlEndpoint }: ImageKitPlayerPro
         input: video.watermark.imagePath,
         position: { focus: video.watermark.position || "bottom_right" },
         transformation: [{ width: video.watermark.width || 150 }],
+      },
+    });
+  }
+
+  // Add first subtitle track as burned-in subtitles (ImageKit overlay)
+  if (video.subtitles && video.subtitles.length > 0) {
+    transformation.push({
+      overlay: {
+        type: "subtitle",
+        input: video.subtitles[0].filePath,
       },
     });
   }

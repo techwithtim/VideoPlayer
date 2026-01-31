@@ -15,6 +15,28 @@
         "opacity": 0.7,
         "width": 120
       }
+    },
+    {
+      "id": "c7f39106-445c-44e5-9baa-972d0cdfb145",
+      "title": "Fastest way to pivot into ai",
+      "description": "",
+      "filePath": "/videos/The_Fastest_Way_to_Pivot_Into_AI_in_2026__From_Beginner_to_Job-Ready__-WBc7PUP2.mp4",
+      "fileName": "The_Fastest_Way_to_Pivot_Into_AI_in_2026__From_Beginner_to_Job-Ready__-WBc7PUP2.mp4",
+      "thumbnailPath": "/thumbnails/OPTION_1__1__H5itI5H7F.PNG",
+      "createdAt": "2026-01-31T12:25:25.276Z",
+      "subtitles": [
+        {
+          "label": "English",
+          "language": "en",
+          "filePath": "/subtitles/captions_SKKcvgiKF.vtt"
+        }
+      ],
+      "watermark": {
+        "imagePath": "/watermarks/logo_final_MDkfB13ef.png",
+        "position": "bottom_right",
+        "opacity": 0.7,
+        "width": 120
+      }
     }
   ]
 }
