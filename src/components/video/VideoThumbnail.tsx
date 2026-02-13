@@ -26,7 +26,7 @@ export default function VideoThumbnail({ video, urlEndpoint }: Props) {
         <div className="thumbnail-info">
           <h3 className="thumbnail-title">{video.title}</h3>
           <p className="thumbnail-date">
-            {new Date(video.createdAt).toLocaleDateString()}
+            {new Date(video.createdAt).toISOString().split('T')[0]}
           </p>
         </div>
       </div>

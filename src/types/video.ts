@@ -4,11 +4,14 @@ export interface Video {
   description: string;
   filePath: string;
   fileName: string;
-  thumbnailPath: string;
+  thumbnailPath?: string;
   duration?: number;
   createdAt: string;
   subtitles?: SubtitleTrack[];
   watermark?: WatermarkConfig;
+  // ImageKit optimization settings
+  quality?: number; // 1-100, default 50
+  format?: "auto" | "mp4" | "webm";
 }
 
 export interface SubtitleTrack {

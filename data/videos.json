@@ -14,7 +14,9 @@
         "position": "bottom_right",
         "opacity": 0.7,
         "width": 120
-      }
+      },
+      "quality": 50,
+      "format": "mp4"
     },
     {
       "id": "c7f39106-445c-44e5-9baa-972d0cdfb145",
@@ -33,6 +35,52 @@
       ],
       "watermark": {
         "imagePath": "/watermarks/logo_final_MDkfB13ef.png",
+        "position": "bottom_right",
+        "opacity": 0.7,
+        "width": 120
+      },
+      "quality": 60,
+      "format": "mp4"
+    },
+    {
+      "id": "a5914a8e-d335-4307-be67-3a6dab1b8858",
+      "title": "Pivot into Ai V2",
+      "description": "",
+      "filePath": "/videos/The_Fastest_Way_to_Pivot_Into_AI_in_2026__From_Beginner_to_Job-Ready__0V4alSwrT.mp4",
+      "fileName": "The_Fastest_Way_to_Pivot_Into_AI_in_2026__From_Beginner_to_Job-Ready__0V4alSwrT.mp4",
+      "thumbnailPath": "/thumbnails/thb_timv1_Wmv0kmHnm.png",
+      "createdAt": "2026-02-05T11:11:08.406Z",
+      "subtitles": [
+        {
+          "label": "English",
+          "language": "en",
+          "filePath": "/subtitles/ai_captions_0Qp6larQ8.srt"
+        }
+      ],
+      "watermark": {
+        "imagePath": "/watermarks/logo_final_lgojlaebw.png",
+        "position": "bottom_right",
+        "opacity": 0.7,
+        "width": 120
+      }
+    },
+    {
+      "id": "9b1b05ff-2281-48a4-8d75-6211a9e4ccf9",
+      "title": "test video",
+      "description": "",
+      "filePath": "/videos/Boot.dev_Insert_-_Nov_11__2025_BrZYLpWCK.mp4",
+      "fileName": "Boot.dev_Insert_-_Nov_11__2025_BrZYLpWCK.mp4",
+      "thumbnailPath": "/thumbnails/4__1__UFX1wpNR6.png",
+      "createdAt": "2026-02-09T08:43:46.330Z",
+      "subtitles": [
+        {
+          "label": "English",
+          "language": "en",
+          "filePath": "/subtitles/captions_Ll7tjDgp-.srt"
+        }
+      ],
+      "watermark": {
+        "imagePath": "/watermarks/file-8XJNuY7HPX3ECN9QgRfEgy-DevLaunch_Square_Logo_DV_zp43qA.png",
         "position": "bottom_right",
         "opacity": 0.7,
         "width": 120

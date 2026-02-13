@@ -9,14 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@imagekit/javascript": "^5.2.1",
     "@imagekit/next": "^2.1.4",
-    "hls.js": "^1.6.15",
-    "next": "16.1.6",
+    "next": "^16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "uuid": "^13.0.0",
-    "video.js": "^8.23.4",
-    "videojs-contrib-quality-levels": "^4.1.0"
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
     "@types/node": "^20",
